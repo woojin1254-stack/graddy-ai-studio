@@ -1,0 +1,35 @@
+{
+  "project": "Graddy AI Studio v3.0",
+  "version": "3.0.0-Viral-Automation",
+  "designTokens": {
+    "colors": {
+      "neutral": "#F5F0E8",
+      "primary": "#1A2E1F",
+      "accent": "#5FA882",
+      "gold": "#A8B87A",
+      "highlight": "#FFEB3B"
+    },
+    "fonts": {
+      "display": "Playfair Display",
+      "body": "Noto Serif KR",
+      "mono": "JetBrains Mono"
+    }
+  },
+  "automationLogic": {
+    "engine": "Shorts Master Prompt v3.0",
+    "archetypes": ["Myth Buster", "The 3 Secrets", "The Progress Loop", "The Curator", "The Unfiltered Truth"],
+    "pacing": "1.5s - 3s per scene",
+    "retentionRules": [
+      "0.5s Pattern Interrupt Hook",
+      "Hormozi-style Word Highlighting",
+      "Cinematic Visual Descriptor Mapping",
+      "Seamless Infinite Loop Closure"
+    ]
+  },
+  "technicalSpecs": {
+    "framework": "React 19 + Vite",
+    "videoEngine": "Remotion 4.0",
+    "outputResolution": "1080x1920 (9:16)",
+    "targetPlatforms": ["YouTube Shorts", "Instagram Reels", "TikTok"]
+  }
+}
