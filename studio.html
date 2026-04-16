@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Studio — GLADDY STUDIO</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <style>
+      .studio-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 120px 40px;
+        display: grid;
+        grid-template-columns: 350px 1fr;
+        gap: 60px;
+      }
+      .studio-panel {
+        background: var(--surface-paper);
+        border: 1px solid var(--border-ultra-thin);
+        padding: 40px;
+        border-radius: 20px;
+      }
+      .input-group {
+        margin-bottom: 30px;
+      }
+      .input-group label {
+        display: block;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        color: var(--secondary-text);
+      }
+      textarea {
+        width: 100%;
+        background: white;
+        border: 1px solid var(--border-ultra-thin);
+        padding: 15px;
+        border-radius: 10px;
+        font-family: 'Noto Serif KR', serif;
+        min-height: 120px;
+        resize: none;
+      }
+      .script-card {
+        background: white;
+        border: 1px solid var(--border-ultra-thin);
+        padding: 24px;
+        margin-bottom: 16px;
+        border-radius: 12px;
+        position: relative;
+      }
+      .preview-box {
+        aspect-ratio: 9 / 16;
+        background: #000;
+        border-radius: 20px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-family: 'JetBrains Mono', monospace;
+        box-shadow: 0 40px 80px rgba(0,0,0,0.2);
+      }
+    </style>
+  </head>
+  <body class="surface-low">
+    <header>
+      <div class="container nav-wrap" style="padding: 0 40px;">
+        <a href="/" class="logo eng-font" style="font-size: 24px;">GLA<span>DD</span>Y</a>
+        <nav style="display: flex; gap: 40px; align-items: center;">
+          <a href="/" class="mono" style="text-decoration: none; color: inherit;">Back to Home</a>
+          <a href="#contact" class="btn-editorial" style="padding: 10px 24px;">Upgrade</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="studio-container">
+        <!-- Sidebar: Inputs -->
+        <aside class="studio-panel">
+          <span class="mono section-label">01 / Script Draft</span>
+          <h2 style="font-size: 32px; margin-bottom: 30px;">AI 기획자</h2>
+          
+          <div class="input-group">
+            <label>Topic / Keywords</label>
+            <textarea placeholder="예: 브랜드 음원의 법적 안전성, 숏츠 마케팅의 미래..."></textarea>
+          </div>
+          
+          <button class="btn-editorial" style="width: 100%; background: var(--forest-deep); color: white;">Generate Script</button>
+          
+          <div style="margin-top: 40px;">
+            <label class="mono" style="font-size: 11px; color: var(--secondary-text);">Status</label>
+            <p class="mono" style="font-size: 13px; margin-top: 10px;">Waiting for input...</p>
+          </div>
+        </aside>
+
+        <!-- Main Content: Preview & Editor -->
+        <section style="display: grid; grid-template-columns: 1fr 400px; gap: 40px;">
+          <div>
+            <span class="mono section-label">02 / Sequence Editor</span>
+            <div id="script-editor" style="margin-top: 30px;">
+              <div class="script-card">
+                <span class="mono" style="font-size: 10px; opacity: 0.5;">SCENE 01 / HOOK</span>
+                <p style="margin-top: 10px;">세상의 모든 시작, 네이버와 함께하세요. (예시)</p>
+              </div>
+              <div class="script-card">
+                <span class="mono" style="font-size: 10px; opacity: 0.5;">SCENE 02 / PROBLEM</span>
+                <p style="margin-top: 10px;">궁금한 무엇이든, 가장 빠르고 정확하게 찾아드립니다.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <span class="mono section-label">03 / Real-time Preview</span>
+            <div class="preview-box" style="margin-top: 30px;">
+              <div style="text-align: center;">
+                <p>REMOTION PLAYER</p>
+                <p style="font-size: 10px; opacity: 0.5; margin-top: 10px;">9:16 Editorial Vertical</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer style="padding: 60px 0; border-top: 1px solid var(--border-ultra-thin);">
+      <div class="container" style="text-align: center;">
+        <p class="mono" style="opacity: 0.3;">Good Day on Playlist Studio 2026 — AI STUDIO ALPHA</p>
+      </div>
+    </footer>
+  </body>
+</html>
