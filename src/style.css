@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@700;900&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+:root {
+  /* Celadon Studio v3.0 - High Fidelity Palette */
+  --bg-color: #D8EFD8;
+  --bg-texture: radial-gradient(circle at 50% 50%, #E4F5E4 0%, #D8EFD8 100%);
+  --surface-white: #FFFFFF;
+  --surface-paper: #EDFAED;
+  --ink-color: #1A2E1F;
+  --border-ultra-thin: rgba(26, 46, 31, 0.1);
+  --secondary-text: #4A7558;
+  
+  /* Accents from Identity Bible */
+  --olive-gold: #A8B87A;
+  --button-green: #3B6E4A;
+  --forest-deep: #1A2E1F;
+  
+  /* Layout Tokens */
+  --container-max: 1320px;
+  --sidebar-w: 280px;
+}
+
+/* Base Styles */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--bg-texture);
+  color: var(--ink-color);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Typography Scales (Editorial Precision) */
+h1, h2, h3 {
+  font-family: 'Noto Serif KR', serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.eng-font {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.01em;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+/* Magazine Grid Layout */
+.magazine-wrap {
+  display: grid;
+  grid-template-columns: 1fr var(--sidebar-w);
+  gap: 40px;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Vertical Text Accents */
+.vertical-label {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  position: absolute;
+  top: 100px;
+  right: -20px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  opacity: 0.3;
+}
+
+/* Hero Section (Mockup Sync) */
+.hero-editorial {
+  position: relative;
+  padding: 160px 0 180px; /* Increased bottom padding to prevent overlap with Vision section */
+  min-height: auto; /* Changed from 90vh to let content define height and avoid accidental overlaps */
+}
+
+.hero-main-title {
+  font-size: 120px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 60px;
+  z-index: 2;
+  position: relative;
+}
+
+.hero-graphic-wrap {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 80px; /* Added 80px bottom margin for safety */
+  position: relative;
+  z-index: 1;
+}
+
+.hero-graphic-wrap img {
+  width: 100%;
+  display: block;
+}
+
+.hero-meta-box {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  max-width: 320px;
+}
+
+/* Section Components */
+section {
+  padding: 140px 0;
+}
+
+.section-label {
+  color: var(--secondary-text);
+  margin-bottom: 24px;
+  display: block;
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 30px;
+}
+
+/* Studio Vision Layout */
+.vision-content {
+  grid-column: 1 / 6;
+}
+
+.vision-visual {
+  grid-column: 7 / 13;
+  position: relative;
+}
+
+.vision-visual img {
+  width: 100%;
+}
+
+/* Premium Cards (Mockup Aesthetic) */
+.studio-card {
+  background: var(--surface-white);
+  border: 1px solid var(--border-ultra-thin);
+  border-radius: 0; /* Square elegant cards in mockup */
+  padding: 50px 40px;
+  transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.studio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(26, 46, 31, 0.05);
+}
+
+.studio-card .card-icon {
+  width: 40px; height: 40px;
+  border-bottom: 2px solid var(--button-green);
+  margin-bottom: 30px;
+}
+
+/* Portfolio Grid */
+.portfolio-masonry {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 320px;
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.portfolio-item {
+  background: var(--surface-paper);
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--border-ultra-thin);
+}
+
+.portfolio-item.wide { grid-column: span 2; }
+.portfolio-item.tall { grid-row: span 2; }
+.portfolio-item.large { grid-column: span 2; grid-row: span 2; }
+
+.portfolio-item img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.05);
+}
+
+/* UI Elements */
+.btn-editorial {
+  display: inline-block;
+  padding: 16px 40px;
+  background: var(--button-green);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: background 0.3s;
+}
+
+.btn-editorial:hover {
+  background: var(--forest-deep);
+}
+
+/* Roadmap Improvements */
+.score-row {
+  margin-bottom: 35px;
+}
+
+.score-row span {
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  color: var(--forest-deep);
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1100px) {
+  .magazine-wrap { grid-template-columns: 1fr; }
+  .hero-main-title { font-size: 72px; }
+  .editorial-grid { grid-template-columns: 1fr; }
+  .vision-content, .vision-visual { grid-column: 1 / -1; }
+  .portfolio-masonry { 
+    grid-template-columns: repeat(2, 1fr); 
+    grid-auto-rows: 240px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-main-title { font-size: 48px; }
+  .portfolio-masonry { 
+    grid-template-columns: 1fr; 
+    grid-auto-rows: 300px;
+  }
+  .portfolio-item.wide, .portfolio-item.tall, .portfolio-item.large {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
